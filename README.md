@@ -2,11 +2,11 @@
 <h1 align="center">Hey, I’m Rangga Dharma.</h1>
 <p align="center"><img src="assets/typing.svg" width="400" alt="Building for Web and Android"></p>
 
-<p align="center">I’m a developer based in Indonesia. I build web and Android apps that help people find their way around campus, plan for emergencies, and order lunch. I’m also exploring image processing and AI with Python.</p>
+<p align="center">I build tools for everyday problems, from finding a classroom to planning an evacuation route. Lately, I’ve been exploring how computers interpret images with Python.</p>
 
 <h2>My toolkit</h2>
 
-<p align="center"><img src="assets/PHP.svg" width="34" height="34" alt="PHP"> &nbsp; <img src="assets/Dart.svg" width="34" height="34" alt="Dart"> &nbsp; <img src="assets/JavaScript.svg" width="34" height="34" alt="JavaScript"> &nbsp; <img src="assets/Python.svg" width="34" height="34" alt="Python"> &nbsp; <img src="assets/Laravel.svg" width="34" height="34" alt="Laravel"> &nbsp; <img src="assets/Flutter.svg" width="34" height="34" alt="Flutter"> &nbsp; <img src="assets/React.svg" width="34" height="34" alt="React"> &nbsp; <img src="assets/MySQL.svg" width="34" height="34" alt="MySQL"> &nbsp; <img src="assets/Git.svg" width="34" height="34" alt="Git"> &nbsp; <img src="assets/GitHub.svg" width="34" height="34" alt="GitHub"></p>
+<p align="center"><img src="assets/toolkit-0.png" width="226" alt="PHP, Dart, JavaScript, Python, Laravel"> &nbsp; <img src="assets/toolkit-1.png" width="226" alt="Flutter, React, MySQL, Git, GitHub"></p>
 
 <p align="center"><strong>Languages</strong> · PHP, Dart, JavaScript, Python<br>
 <strong>Frameworks &amp; libraries</strong> · Laravel, Flutter, React<br>
@@ -44,4 +44,7 @@
 <h2>Let’s connect</h2>
 
 <p align="center">Have a project idea or a question about my work?</p>
-<p align="center"><a href="https://github.com/Rnggadhrmp/Rnggadhrmp/issues/new">Start a public conversation ↗</a><br><a href="https://github.com/Rnggadhrmp?tab=repositories">Explore my repositories ↗</a></p>
+<p align="center"><a href="https://github.com/Rnggadhrmp/Rnggadhrmp/issues/new"><img src="assets/issue.svg" width="142" alt="Public issue"></a> &nbsp; <a href="https://github.com/Rnggadhrmp/?tab=repositories"><img src="assets/repositories.svg" width="142" alt="Repositories"></a></p>
+
+<p align="center"><img src="assets/inon-footer.png" width="100%" alt=""></p>
+<p align="center"><img src="assets/signoff.svg" width="450" alt="Always curious. Always building. Always learning."></p>
