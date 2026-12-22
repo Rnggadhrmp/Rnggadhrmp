@@ -2,22 +2,15 @@
 <h1 align="center">Hey, I’m Rangga Dharma.</h1>
 <p align="center"><img src="assets/typing.svg" width="400" alt="Building for Web and Android"></p>
 
-I’m a developer based in Indonesia. I write PHP for the server, build interfaces with React and Flutter, and use Python for image processing.
+<p align="center">I’m a developer based in Indonesia. I build web and Android apps that help people find their way around campus, plan for emergencies, and order lunch. I’m also exploring image processing and AI with Python.</p>
 
 <h2>My toolkit</h2>
-<p><strong>Languages</strong><br>
-<img src="assets/PHP.svg" height="38" width="38" alt="PHP">
-<img src="assets/Dart.svg" height="38" width="38" alt="Dart">
-<img src="assets/JavaScript.svg" height="38" width="38" alt="JavaScript">
-<img src="assets/Python.svg" height="38" width="38" alt="Python"></p>
-<p><strong>Frameworks &amp; libraries</strong><br>
-<img src="assets/Laravel.svg" height="38" width="38" alt="Laravel">
-<img src="assets/Flutter.svg" height="38" width="38" alt="Flutter">
-<img src="assets/React.svg" height="38" width="38" alt="React"></p>
-<p><strong>Data &amp; tools</strong><br>
-<img src="assets/MySQL.svg" height="38" width="38" alt="MySQL">
-<img src="assets/Git.svg" height="38" width="38" alt="Git">
-<img src="assets/GitHub.svg" height="38" width="38" alt="GitHub"></p>
+
+<p align="center"><img src="assets/PHP.svg" width="34" height="34" alt="PHP"> &nbsp; <img src="assets/Dart.svg" width="34" height="34" alt="Dart"> &nbsp; <img src="assets/JavaScript.svg" width="34" height="34" alt="JavaScript"> &nbsp; <img src="assets/Python.svg" width="34" height="34" alt="Python"> &nbsp; <img src="assets/Laravel.svg" width="34" height="34" alt="Laravel"> &nbsp; <img src="assets/Flutter.svg" width="34" height="34" alt="Flutter"> &nbsp; <img src="assets/React.svg" width="34" height="34" alt="React"> &nbsp; <img src="assets/MySQL.svg" width="34" height="34" alt="MySQL"> &nbsp; <img src="assets/Git.svg" width="34" height="34" alt="Git"> &nbsp; <img src="assets/GitHub.svg" width="34" height="34" alt="GitHub"></p>
+
+<p align="center"><strong>Languages</strong> · PHP, Dart, JavaScript, Python<br>
+<strong>Frameworks &amp; libraries</strong> · Laravel, Flutter, React<br>
+<strong>Data &amp; tools</strong> · MySQL, Git, GitHub</p>
 
 <h2>Selected work</h2>
 
@@ -38,11 +31,17 @@ I’m a developer based in Indonesia. I write PHP for the server, build interfac
 
 <h2>GitHub activity</h2>
 
-<img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/stats.svg" width="100%" alt="Public repositories, stars received and followers">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/activity-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/activity.svg" width="100%" alt="Contributions over the past year, public repos, current streak and most common primary languages">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/night.svg">
   <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/snake.svg" width="100%" alt="Animated contribution calendar">
 </picture>
 
-<p align="center"><a href="https://github.com/Rnggadhrmp?tab=repositories">Explore all repositories ↗</a></p>
+<h2>Let’s connect</h2>
+
+<p align="center">Have a project idea or a question about my work?</p>
+<p align="center"><a href="https://github.com/Rnggadhrmp/Rnggadhrmp/issues/new">Start a public conversation ↗</a> &nbsp; · &nbsp; <a href="https://github.com/Rnggadhrmp?tab=repositories">Explore my repositories ↗</a></p>

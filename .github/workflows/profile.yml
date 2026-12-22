@@ -5,7 +5,7 @@ on:
     - cron: "23 1 * * *"
   push:
     branches: [main]
-    paths: ['.github/workflows/profile.yml']
+    paths: ['.github/workflows/profile.yml', '.github/activity.cjs']
 permissions:
   contents: write
 jobs:
@@ -20,21 +20,12 @@ jobs:
         with:
           github_user_name: Rnggadhrmp
           outputs: |
-            dist/snake.svg?color_snake=%238b5cf6&color_dots=%23e6e9f2,%23d0c2ff,%23b399fc,%23815ae0,%234d29a0
-            dist/night.svg?color_snake=%2382e9df&color_dots=%23232633,%23473872,%237b58bd,%23af93fb,%23ded4ff
+            dist/snake.svg?color_snake=%237354c7&color_dots=%23e6e9f2,%23d0c2ff,%23b399fc,%23815ae0,%234d29a0
+            dist/night.svg?color_snake=%2389e3de&color_dots=%23232633,%23473872,%237b58bd,%23af93fb,%23c7bbff
       - name: Build public stats
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api --paginate --slurp 'users/Rnggadhrmp/repos?type=owner&per_page=100' > "$RUNNER_TEMP/repos.json"
-          gh api users/Rnggadhrmp --jq .followers > "$RUNNER_TEMP/followers"
-          node <<'JS'
-          const fs=require('fs'), dir=process.env.RUNNER_TEMP
-          const repos=require(dir+'/repos.json').flat().filter(r=>!r.private)
-          const values=[repos.length,repos.reduce((s,r)=>s+r.stargazers_count,0),Number(fs.readFileSync(dir+'/followers'))]
-          const cards=values.map((v,i)=>'<g transform="translate('+(130+260*i)+' 0)"><text y="56" font-size="40" font-weight="bold" fill="#c5b9ff">'+v+'</text><text y="89" font-size="20" fill="#f1f4ff">'+['Public repos','Stars received','Followers'][i]+'</text></g>').join('')
-          fs.writeFileSync('dist/stats.svg','<svg xmlns="http://www.w3.org/2000/svg" width="780" height="120" viewBox="0 0 780 120"><rect width="780" height="120" rx="16" fill="#191c29"/><g font-family="Arial,sans-serif" text-anchor="middle">'+cards+'</g></svg>')
-          JS
+        run: node .github/activity.cjs
       - name: Publish graphics
         env:
           GH_TOKEN: ${{ github.token }}
@@ -47,7 +38,7 @@ jobs:
             git fetch origin graphics
             git reset --mixed FETCH_HEAD
           fi
-          git add stats.svg snake.svg night.svg
+          git add activity.svg activity-mobile.svg snake.svg night.svg
           git diff --cached --quiet && exit 0
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh profile graphics"
           git push origin graphics

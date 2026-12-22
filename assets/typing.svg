@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="52" viewBox="0 0 520 52">
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="52" viewBox="0 0 410 52">
 <style>
-@keyframes type{0%{width:0}45%,85%{width:455px}100%{width:0}}
+@keyframes type{0%{width:0}45%,85%{width:366px}100%{width:0}}
 @keyframes blink{50%{opacity:0}}
-#maskline{animation:type 7s steps(32,end) infinite}
+#maskline{animation:type 7s steps(26,end) infinite}
 #cursor{animation:blink 1s steps(1) infinite}
 @media(prefers-reduced-motion:reduce){#maskline,#cursor{animation:none}}
+@media(prefers-color-scheme:light){text,#cursor{fill:#6045ad}}
 </style>
-<clipPath id="clip"><rect id="maskline" width="455" height="52"/></clipPath>
-<rect width="520" height="52" rx="12" fill="#191c29"/>
+<clipPath id="clip"><rect id="maskline" width="366" height="52"/></clipPath>
 <text x="15" y="34" fill="#82e9df" font-family="monospace" font-size="23">&gt;</text>
 <g transform="translate(40)" clip-path="url(#clip)"><text y="34" fill="#d1c7ff" font-family="monospace" font-size="23">Building for Web &amp; Android<tspan id="cursor" fill="#82e9df">_</tspan></text></g>
 </svg>
