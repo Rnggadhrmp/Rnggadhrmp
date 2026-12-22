@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 255" width="1000" height="255">
+<defs>
+<linearGradient id="sky"><stop stop-color="#101027"/><stop offset="1" stop-color="#292053"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#afa3fa" opacity=".32"/></pattern>
+<linearGradient id="line"><stop stop-color="#92ebde"/><stop offset="1" stop-color="#b3a0ff"/></linearGradient>
+</defs>
+<rect width="1000" height="255" rx="22" fill="url(#sky)"/>
+<path fill="url(#grid)" d="M560 0h420q20 0 20 20v215q0 20-20 20H560Z"/>
+<g fill="none" stroke="#998ce0" opacity=".32" stroke-width="2">
+<path d="M670 0v84h100V0M1000 110H860v145M590 255v-54h135v54M940 0v58h60M540 142h72V0"/>
+<circle cx="811" cy="133" r="104"/><circle cx="811" cy="133" r="124"/></g>
+<path d="M596 180h66q15 0 15-15v-28q0-15 15-15h104q15 0 15 15v32q0 15 15 15h75q15 0 15-15V74" stroke="url(#line)" fill="none" stroke-width="6" stroke-linecap="round"/>
+<circle cx="596" cy="180" r="10" fill="#14142b" stroke="#92ebde" stroke-width="5"/>
+<circle cx="811" cy="152" r="6" fill="white"/>
+<circle cx="916" cy="74" r="27" fill="#b6a1ff" opacity=".22"/><circle cx="916" cy="74" r="13" fill="#cfc2ff" stroke="#fff" stroke-width="4"/>
+<g font-family="Arial, sans-serif"><text x="56" y="72" font-size="17" letter-spacing="4" fill="#9ae5d9" font-weight="bold">WEB + ANDROID</text>
+<text x="52" y="151" font-weight="bold" font-size="65" letter-spacing="-2" fill="#fff">Rangga Dharma</text>
+<text x="56" y="202" font-size="23" fill="#cdc6ed">Laravel  /  Flutter  /  MySQL</text></g></svg>
