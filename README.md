@@ -1,22 +1,28 @@
-<img src="./assets/rangga.svg" width="100%" alt="Rangga Dharma — Web dan Android dengan Laravel, Flutter, dan MySQL">
+<img src="./assets/Inon.png" width="100%" alt="A silver-haired figure in the rain, lit by a break in the clouds">
 
-Saya membangun aplikasi web dan Android. Saya suka mengerjakan satu alur sampai ke detail kecilnya, dari cara pengguna mengajukan pertanyaan hingga apa yang mereka lihat setelah mengetuk jawabannya.
+# Rangga Dharma
 
-## Proyek unggulan · [UniPath](https://github.com/Rnggadhrmp/UniPath)
+**Web & mobile developer** · Indonesia
 
-**“Di mana Laboratorium Multimedia?”**
+I build web and Android apps. I like working on the details that connect the two, from keeping data in sync to making sure a small screen still feels easy to use.
 
-Di UniPath, mahasiswa bisa menanyakan lokasi ke Asisten Kampus, membuka detail ruang dari jawaban, lalu mengikuti simulasi navigasi berbasis foto menuju **FTK61** di Fakultas Teknik Universitas Negeri Padang.
+### Tools I use
 
-<p align="center">
-  <img src="./assets/assistant-light.webp" width="28%" alt="Asisten Kampus AI">
-  <img src="./assets/explorer-light.webp" width="28%" alt="Penelusuran gedung dan ruangan kampus">
-  <img src="./assets/stairs-dark.webp" width="28%" alt="Simulasi petunjuk arah di tangga menuju FTK61">
-</p>
+**Web**　PHP · Laravel · JavaScript · React<br>
+**Mobile**　Dart · Flutter<br>
+**Data**　MySQL · Python
 
-Dua keputusan teknis yang menarik dari proyek ini
+### Selected work
 
-- **Navigasi dalam gedung.** Aplikasi Android menghitung rute pada denah 2D dengan algoritma Dijkstra. Simulasi foto membantu pengguna mengenali jalur menuju lab.
-- **Privasi percakapan.** Asisten mencari jawaban dari data kampus terlebih dahulu. Pertanyaan hanya diteruskan ke Gemini jika diperlukan dan pengguna sudah memberi izin.
+**[SiagaNow](https://github.com/Rnggadhrmp/SiagaNow)**　↗　[Mobile](https://github.com/Rnggadhrmp/SiagaNowMobile)<br>
+A cross-platform project with a PHP web app and a companion app built with Dart.
 
-[**Jelajahi UniPath ↗**](https://github.com/Rnggadhrmp/UniPath) &nbsp; · &nbsp; [Arsitektur dan fitur](https://github.com/Rnggadhrmp/UniPath/blob/main/docs/final/ARSITEKTUR-DAN-FITUR.md)
+**[KantinKu](https://github.com/Rnggadhrmp/Kantinku_17)**<br>
+A canteen app where I explored how custom React hooks and reducers can keep business logic out of the interface.
+
+**[UniPath](https://github.com/Rnggadhrmp/UniPath)**<br>
+A campus guide for finding rooms, following indoor routes, and booking spaces on the web and Android.
+
+---
+
+[All repositories](https://github.com/Rnggadhrmp?tab=repositories) · [Personal website source](https://github.com/Rnggadhrmp/Website-Personal)
