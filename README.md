@@ -20,9 +20,21 @@ I’m a developer based in Indonesia. I write PHP for the server, build interfac
 <img src="assets/GitHub.svg" height="38" width="38" alt="GitHub"></p>
 
 <h2>Selected work</h2>
-<p><strong><a href="https://github.com/Rnggadhrmp/SiagaNow">SiagaNow</a></strong>　·　<a href="https://github.com/Rnggadhrmp/SiagaNowMobile">Mobile companion ↗</a><br>A PHP web app paired with a mobile client written in Dart.</p>
-<p><strong><a href="https://github.com/Rnggadhrmp/Kantinku_17">KantinKu</a></strong><br>A canteen app exploring state management with React hooks and reducers.</p>
-<p><strong><a href="https://github.com/Rnggadhrmp/UniPath">UniPath</a></strong><br>A campus guide for finding rooms, following indoor routes, and reserving spaces.</p>
+
+<p><a href="https://github.com/Rnggadhrmp/UniPath"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/UniPath-390.png">
+  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/UniPath-860.png" width="100%" alt="01 / CAMPUS NAVIGATION UniPath Find rooms, follow indoor routes and reserve spaces on campus. Laravel · Flutter · MySQL ↗">
+</picture></a></p>
+
+<p><a href="https://github.com/Rnggadhrmp/SiagaNow"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/SiagaNow-390.png">
+  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/SiagaNow-860.png" width="100%" alt="02 / DISASTER PREPAREDNESS SiagaNow Explore evacuation maps and check local weather conditions. PHP · Dart · Flutter ↗">
+</picture></a></p>
+
+<p><a href="https://github.com/Rnggadhrmp/Kantinku_17"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/Kantinku_17-390.png">
+  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/Kantinku_17-860.png" width="100%" alt="03 / CAMPUS DINING KantinKu A campus food ordering app built around testable React hooks. React · JavaScript · Jest ↗">
+</picture></a></p>
 
 <h2>GitHub activity</h2>
 
