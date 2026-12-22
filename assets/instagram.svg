@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="52" viewBox="0 0 296 52">
+<defs>
+<linearGradient id="surface"><stop stop-color="#35213c"/><stop offset="1" stop-color="#191a2c"/></linearGradient>
+<linearGradient id="ig" x1="0" y1="1" x2=".85" y2="0"><stop stop-color="#ffcd75"/><stop offset=".5" stop-color="#fd78b0"/><stop offset="1" stop-color="#c19aff"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="295" height="51" rx="12" fill="url(#surface)" stroke="#a66eac"/>
+<g fill="none" stroke="url(#ig)" stroke-width="2.5">
+<rect x="17" y="14" width="24" height="24" rx="7"/>
+<circle cx="29" cy="26" r="5.7"/></g>
+<circle cx="36" cy="19" r="1.5" fill="#ec91da"/>
+<g font-family="Arial,sans-serif"><text x="56" y="20" font-size="10" font-weight="bold" letter-spacing="1.7" fill="#efb2dd">INSTAGRAM</text><text x="55" y="38" font-size="16" font-weight="bold" fill="#fff6ff">@ranggadhrmp_</text></g>
+<path d="M264 32l12-12m-11 0h11v11" fill="none" stroke="#edb8e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
