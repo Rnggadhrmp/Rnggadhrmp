@@ -32,8 +32,8 @@
 <h2>GitHub activity</h2>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/activity-mobile.svg">
-  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/graphics/activity.svg" width="100%" alt="Contributions over the past year, public repos, current streak and most common primary languages">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/refs/heads/graphics/activity-mobile.svg?v=3">
+  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/refs/heads/graphics/activity.svg?v=3" width="100%" alt="Contributions over the past year, public repos, current streak and most common primary languages">
 </picture>
 
 <picture>
