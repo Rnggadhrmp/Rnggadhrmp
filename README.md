@@ -43,7 +43,7 @@
 
 <h2>Let’s connect</h2>
 
-<p align="center">Have a project idea or a question about my work?</p>
+<p align="center">Have a project idea? Find me on<br><a href="https://www.instagram.com/ranggadhrmp_/">Instagram · @ranggadhrmp_</a></p>
 <p align="center"><a href="https://github.com/Rnggadhrmp/Rnggadhrmp/issues/new"><img src="assets/issue.svg" width="142" alt="Public issue"></a> &nbsp; <a href="https://github.com/Rnggadhrmp/?tab=repositories"><img src="assets/repositories.svg" width="142" alt="Repositories"></a></p>
 
 <p align="center"><img src="assets/inon-footer.png" width="100%" alt=""></p>
