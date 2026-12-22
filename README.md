@@ -44,4 +44,4 @@
 <h2>Let’s connect</h2>
 
 <p align="center">Have a project idea or a question about my work?</p>
-<p align="center"><a href="https://github.com/Rnggadhrmp/Rnggadhrmp/issues/new">Start a public conversation ↗</a> &nbsp; · &nbsp; <a href="https://github.com/Rnggadhrmp?tab=repositories">Explore my repositories ↗</a></p>
+<p align="center"><a href="https://github.com/Rnggadhrmp/Rnggadhrmp/issues/new">Start a public conversation ↗</a><br><a href="https://github.com/Rnggadhrmp?tab=repositories">Explore my repositories ↗</a></p>
