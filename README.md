@@ -21,7 +21,7 @@
 
 <p><a href="https://github.com/Rnggadhrmp/SiagaNow"><picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/SiagaNow-390.png">
-  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/SiagaNow-860.png" width="100%" alt="02 / DISASTER PREPAREDNESS SiagaNow Explore evacuation maps and check local weather conditions. PHP · Dart · Flutter ↗">
+  <img src="https://raw.githubusercontent.com/Rnggadhrmp/Rnggadhrmp/main/assets/work/SiagaNow-860.png" width="100%" alt="02 / DISASTER PREPAREDNESS SiagaNow Explore evacuation maps and get weather updates for your location. PHP · Dart · Flutter ↗">
 </picture></a></p>
 
 <p><a href="https://github.com/Rnggadhrmp/Kantinku_17"><picture>
